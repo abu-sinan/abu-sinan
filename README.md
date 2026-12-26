@@ -200,10 +200,10 @@ A standalone Express backend used to experiment with deploying a Node.js web ser
 <div align="center">
 
 <a href="https://github.com/abu-sinan">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=abu-sinan&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=tokyonight&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" alt="GitHub profile statistics"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=abu-sinan&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=tokyonight&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" alt="GitHub profile statistics"/>
 </a>
 <a href="https://github.com/abu-sinan">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abu-sinan&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Most used public repository languages"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=abu-sinan&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Most used public repository languages"/>
 </a>
 
 <br/>
@@ -215,7 +215,7 @@ A standalone Express backend used to experiment with deploying a Node.js web ser
 <br/>
 
 <a href="https://github.com/abu-sinan">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=abu-sinan&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+  <img width="95%" src="https://github-act-graph.rodriaum.com/graph?username=abu-sinan&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 </a>
 
 </div>
