@@ -1,429 +1,203 @@
-<!-- =============================================
-     ABU SINAN — GITHUB PROFILE README
-     github.com/abu-sinan
-     abusinan1523@gmail.com
-============================================= -->
+<!--
+  Abu Sinan — GitHub Profile
+  A clean, project-first developer profile.
+-->
+
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0d1117,45:123b65,100:00d9ff&text=ABU%20SINAN&fontColor=ffffff&fontSize=58&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20AUTOMATION%20%7C%20SAAS%20BUILDER&descSize=14&descAlignY=68&animation=fadeIn"
+    width="100%"
+    alt="Abu Sinan — Full-Stack Developer, AI Automation and SaaS Builder"
+  />
+  <br/>
+
+  <a href="https://www.abusinan.me"><img src="https://img.shields.io/badge/PORTFOLIO-abusinan.me-0a84ff?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://www.upwork.com/freelancers/~01e30dce1e0e342629"><img src="https://img.shields.io/badge/HIRE_ME-Upwork-6fda44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/></a>
+  <a href="https://linkedin.com/in/abusinan"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://x.com/AbuSinan_"><img src="https://img.shields.io/badge/X-Follow-111111?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="mailto:abusinan1523@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=abu-sinan&style=flat-square&color=0a84ff&label=PROFILE+VIEWS" alt="Profile views"/>
+  <br/><br/>
+  <em>Turning ideas into useful products, automations, and reliable systems.</em>
+</div>
+
+---
+
+## About
+
+I'm Abu Sinan, a developer and builder from Bangladesh 🇧🇩, focused on full-stack product development, Python automation, AI-powered workflows, and SaaS.
+
+I enjoy taking a problem from idea to implementation: designing the product experience, building the application and backend, connecting services, and getting it deployed.
+
+- **I build:** web applications, e-commerce platforms, automation bots, AI integrations, and SaaS products.
+- **I focus on:** practical solutions, clean interfaces, maintainable code, and production-minded systems.
+- **Currently exploring:** LLM agents, retrieval-augmented generation (RAG), async Python, background jobs, and scalable product architecture.
+- **Open to:** freelance projects, automation consulting, and AI integrations.
+
+## What I Work With
 
 <div align="center">
 
-<!-- ═══════════════════════════════════════════ -->
-<!--                 HERO SECTION                -->
-<!-- ═══════════════════════════════════════════ -->
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a84ff,100:00d9ff&height=200&section=header&text=Abu%20Sinan&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20AI%20Automation%20%E2%80%A2%20SaaS%20Builder&descAlignY=58&descSize=18&descColor=94a3b8&animation=fadeIn"
-  width="100%"
-  alt="Abu Sinan"
-/>
-
-<br/>
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&repeat=true&width=600&height=45&lines=Building+AI+systems+that+actually+ship.;Automating+what+shouldn%27t+be+manual.;Full+Stack+%E2%80%A2+Python+%E2%80%A2+Next.js+%E2%80%A2+AI;Turning+ideas+into+production+products."
-  alt="Typing SVG"
-/>
-
-<br/><br/>
-
-[![Portfolio](https://img.shields.io/badge/◈_Portfolio-abusinan.me-0a84ff?style=for-the-badge&logoColor=white)](https://www.abusinan.me)
-[![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-6fda44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01e30dce1e0e342629)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abusinan)
-[![X](https://img.shields.io/badge/X_%2F_Twitter-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AbuSinan_)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abusinan1523@gmail.com)
-
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=abu-sinan&style=for-the-badge&color=0a84ff&label=PROFILE+VIEWS)](https://github.com/abu-sinan)
+| Frontend | Backend & Automation | AI & Data | Infrastructure |
+|:--|:--|:--|:--|
+| Next.js · React · TypeScript | Python · FastAPI · Node.js | OpenAI API · Gemini API · LangChain | Docker · Linux · Nginx |
+| JavaScript · Tailwind CSS | Playwright · Celery | PostgreSQL · Supabase · Redis | Git · GitHub Actions · Vercel |
+| Framer Motion | Telegram Bot API | Firebase · Google Sheets API | VPS deployment |
 
 </div>
 
-<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,python,fastapi,nodejs,postgres,supabase,redis,docker,linux,git,github,vercel&perline=8" alt="Technology icons"/>
+</p>
 
-<!-- ═══════════════════════════════════════════ -->
-<!--               ABOUT SECTION                 -->
-<!-- ═══════════════════════════════════════════ -->
+## Featured Projects
 
-```typescript
-const AbuSinan = {
-  identity   : "Full Stack Developer · AI Automation Engineer · SaaS Builder",
-  location   : "Bangladesh 🇧🇩",
-  available  : true,
-  hire       : "https://www.upwork.com/freelancers/~01e30dce1e0e342629",
+### 🛍️ ShopSeeMe — Fashion E-commerce
 
-  building   : [
-    "AI workflow automation systems",
-    "Smart bots for real business problems",
-    "SaaS products with clean, minimal UIs",
-    "E-commerce automation platforms",
-  ],
+A modern fashion e-commerce platform being built for the Bangladesh market, with a focus on a clean shopping experience and secure store operations.
 
-  currentFocus: {
-    ai        : "LLM agents, RAG pipelines, AI-powered automation",
-    frontend  : "Next.js 15, TypeScript, shadcn/ui",
-    backend   : "FastAPI, async Python, Redis queues",
-    infra     : "Docker, GitHub Actions, VPS deployment",
-  },
+- Product catalog, categories, variants, cart, wishlist, and checkout workflows.
+- Customer accounts, order tracking, invoices, and admin operations.
+- Supabase for database, authentication, and storage; Next.js and Vercel for the application.
+- Payment workflow planning for Cash on Delivery, bKash, Nagad, and Rocket.
 
-  philosophy : "Ship fast. Build clean. Automate everything worth automating.",
-};
-```
+**Stack:** `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Vercel`
 
-<br/>
+<sub>Private repository · Project in development</sub>
 
-<!-- ═══════════════════════════════════════════ -->
-<!--               TECH STACK                    -->
-<!-- ═══════════════════════════════════════════ -->
+### ▶️ AS Stream — Telegram Entertainment Platform
 
-<div align="center">
+A Telegram-based platform concept for browsing series, seasons, and episodes, with language-specific video versions and subtitle options.
 
-### ◈ &nbsp;TECH STACK&nbsp; ◈
+- Organized discovery by series → season → episode.
+- Separate language and subtitle editions.
+- Telegram bot-based access and content delivery.
 
-</div>
+**Stack:** `Telegram Bot API` `Node.js` `Web Application`
 
-<br/>
+<sub>Private repository · Project in development</sub>
 
-**`Frontend`**&nbsp;
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+### 🤖 Pop Mart Auto-Purchase Bot
 
-**`Backend & Automation`**&nbsp;
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=flat-square&logo=playwright&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+A Python automation project for monitoring product availability and streamlining checkout workflows.
 
-**`AI / LLM`**&nbsp;
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+- Multi-product configuration.
+- Telegram status notifications.
+- Persistent Linux service setup and logging.
 
-**`Database & Storage`**&nbsp;
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+**Stack:** `Python` `Playwright` `Telegram API` `Linux`
 
-**`DevOps & Tools`**&nbsp;
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+[View repository](https://github.com/abu-sinan/popmart_bot)
 
-<br/>
+### 📞 Twilio Auto Call Bot
 
-<!-- ═══════════════════════════════════════════ -->
-<!--            FEATURED PROJECTS                -->
-<!-- ═══════════════════════════════════════════ -->
+A scheduled Python bot for recurring outbound voice calls using Twilio's Voice API.
 
-<div align="center">
-
-### ◈ &nbsp;FEATURED PROJECTS&nbsp; ◈
-
-</div>
-
-<br/>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 &nbsp;Pop Mart Auto-Purchase Bot
-> Stealth checkout automation that monitors stock, beats the queue, and completes purchase — faster than any human.
-
-**Problem:** Limited-edition drops sell out in seconds. Manual checkout is impossible at scale.
-
-**Stack:** `Python` `Playwright` `Telegram API` `systemd` `Linux`
-
-**Key Features:**
-- Anti-bot stealth mode bypass
-- Real-time Telegram alerts on every step
-- 24/7 systemd service with auto-restart
-- Multi-product config via JSON
-- Log rotation & isolated sessions
-
-[![View Repo](https://img.shields.io/badge/◈_View_Repo-0a84ff?style=flat-square&logoColor=white)](https://github.com/abu-sinan/popmart_bot)
-![Stars](https://img.shields.io/github/stars/abu-sinan/popmart_bot?style=flat-square&color=ffd700&label=Stars)
-
-</td>
-<td width="50%" valign="top">
-
-### 📞 &nbsp;Twilio Auto Call Bot
-> Python automation bot that schedules and places monthly outbound voice calls using Twilio's Voice API.
-
-**Problem:** Recurring monthly check-ins, orders, and reminders are easy to miss when handled manually.
+- Scheduled monthly execution.
+- Retry handling for unsuccessful calls.
+- Text-to-speech voice messages and attempt logging.
 
 **Stack:** `Python` `Twilio Voice API` `schedule`
 
-**Key Features:**
-- Scheduled execution (last day of the month at 9:02 AM)
-- Retry logic (up to 3 attempts on busy/failed calls)
-- Text-to-Speech voice message via Twilio
-- Detailed attempt logging to `call_log.txt`
+[View repository](https://github.com/abu-sinan/twilio-auto-call-bot)
 
-[![View Repo](https://img.shields.io/badge/◈_View_Repo-0a84ff?style=flat-square&logoColor=white)](https://github.com/abu-sinan/twilio-auto-call-bot)
-![Stars](https://img.shields.io/github/stars/abu-sinan/twilio-auto-call-bot?style=flat-square&color=ffd700&label=Stars)
+### 🔐 SSH Intrusion Monitor
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+A Linux monitoring project designed to detect suspicious SSH login activity and send Telegram alerts.
 
-### 🔐 &nbsp;SSH Intrusion Monitor
-> Real-time Linux threat detection that fires a Telegram alert the moment suspicious login activity hits your server.
-
-**Problem:** Solo devs running a Linux VPS have zero visibility into attacks happening right now.
+- Monitors authentication log activity.
+- Sends alerts for suspicious login attempts.
+- Runs as a background service.
 
 **Stack:** `Python` `Telegram Bot API` `Linux` `systemd`
 
-**Key Features:**
-- Parses `/var/log/auth.log` in real-time
-- Instant Telegram push on failed SSH attempts
-- IP geolocation on suspicious requests
-- Runs silently as a background daemon
+<sub>Private project</sub>
 
-![Private Repo](https://img.shields.io/badge/Private_Repo-334155?style=flat-square&logo=github&logoColor=white)
+### 🎤 AI Persona Interview Engine
 
-</td>
-<td width="50%" valign="top">
+An AI-assisted research tool concept for generating synthetic customer interview responses at scale.
 
-### 🎤 &nbsp;AI Persona Interview Engine
-> Generates thousands of synthetic customer interviews using LLM APIs — in minutes, not months.
+- Configurable personas and prompts.
+- Retry and rate-limit handling.
+- Google Sheets export workflow.
 
-**Problem:** UX research is slow, expensive, and impossible to scale for early-stage teams.
+**Stack:** `Python` `Gemini API` `Google Sheets API`
 
-**Stack:** `Python` `Gemini 2.0 Flash` `Google Sheets API`
+<sub>Private project</sub>
 
-**Key Features:**
-- Human-like interview responses at scale
-- Rate limit & exponential retry handling
-- Exports directly to Google Sheets
-- Configurable persona count and prompts
+### 📊 Crypto Signal Tracker Bot
 
-![Private Repo](https://img.shields.io/badge/Private_Repo-334155?style=flat-square&logo=github&logoColor=white)
+A Telegram-connected automation project for tracking trade signals and recording updates.
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 📊 &nbsp;Crypto Signal Tracker Bot
-> Tracks trading signals, logs to Sheets, and fires TP/SL alerts via Telegram — fully automated.
-
-**Problem:** Manual signal tracking causes missed entries. You can't watch charts 24/7.
+- Signal logging and history.
+- Take-profit and stop-loss alert workflow.
+- Google Sheets integration.
 
 **Stack:** `Python` `Telegram Bot API` `Google Sheets API`
 
-**Key Features:**
-- Real-time signal ingestion and logging · Automatic Take Profit / Stop Loss alerts · Google Sheets history integration · Runs continuously as a background service
+<sub>Private project</sub>
 
-![Private Repo](https://img.shields.io/badge/Private_Repo-334155?style=flat-square&logo=github&logoColor=white)
+### ⚙️ Render Test Backend
 
-</td>
-</tr>
-</table>
+A standalone Node.js and Express backend created to test deployment as a Render Web Service.
 
-<br/>
+- Simple service structure.
+- Environment variable example.
+- Render deployment configuration.
 
-<!-- ═══════════════════════════════════════════ -->
-<!--           AI & AUTOMATION SECTION           -->
-<!-- ═══════════════════════════════════════════ -->
+**Stack:** `Node.js` `Express` `Render`
 
-<div align="center">
+<sub>Private repository · Testing project</sub>
 
-### ◈ &nbsp;AI · AUTOMATION · SYSTEMS&nbsp; ◈
+---
 
-</div>
+## AI, Automation & Systems
 
-<br/>
+I’m especially interested in building software that reduces repetitive work and connects tools into useful workflows.
 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                                                                       │
-│   ⚡  WHAT I BUILD WITH AI                                            │
-│                                                                       │
-│   ◆  LLM-powered agents that replace entire manual workflows         │
-│   ◆  Intelligent bots that monitor, decide, and act autonomously     │
-│   ◆  RAG pipelines that make any document queryable in seconds       │
-│   ◆  Automation systems that run 24/7 without human intervention     │
-│   ◆  AI-enhanced SaaS products with measurable business value        │
-│                                                                       │
-│   🔧  HOW I BUILD                                                     │
-│                                                                       │
-│   ◆  Python-first backend with async architecture                    │
-│   ◆  Next.js frontend with server-side AI integration                │
-│   ◆  Supabase + pgvector for AI-native data storage                  │
-│   ◆  Celery + Redis for scalable async job queues                    │
-│   ◆  Docker + GitHub Actions for reproducible deployments            │
-│                                                                       │
-└─────────────────────────────────────────────────────────────────────┘
-```
+- LLM-powered assistants and multi-step agents.
+- RAG pipelines and document-based question answering.
+- Telegram bots and business process automation.
+- Async task processing and queue-based architecture.
+- AI-enhanced web products and SaaS integrations.
 
-<br/>
+## Principles
 
-<!-- ═══════════════════════════════════════════ -->
-<!--             GITHUB ANALYTICS                -->
-<!-- ═══════════════════════════════════════════ -->
+| Principle | How I apply it |
+|:--|:--|
+| Ship useful things | A working product creates more value than an unfinished perfect plan. |
+| Automate repetition | Repeated manual work is an opportunity for a reliable workflow. |
+| Build for clarity | Keep interfaces, code, and architecture understandable. |
+| Design for operation | Think about deployment, monitoring, and maintenance—not only the demo. |
+| Show the work | Prefer working projects and clear outcomes over unsupported claims. |
 
-<div align="center">
+## 2026 Focus
 
-### ◈ &nbsp;GITHUB ANALYTICS&nbsp; ◈
+- [x] Build a personal portfolio with multilingual support.
+- [x] Build Python bots and automation projects.
+- [ ] Launch a SaaS product with paying users.
+- [ ] Deepen async Python and Redis queue architecture.
+- [ ] Ship a RAG pipeline in a real product.
+- [ ] Build an AI agent with multi-step tool use.
+- [ ] Reach $1,000 MRR from a shipped SaaS product.
+- [ ] Contribute meaningfully to an open-source project.
+- [ ] Publish an AI automation template library.
 
-<br/>
+---
 
-<img
-  src="https://github-readme-stats-sigma-five.vercel.app/api?username=abu-sinan&show_icons=true&theme=tokyonight&hide_border=true"
-  height="170"
-  alt="Abu Sinan GitHub Stats"
-/>
-&nbsp;&nbsp;
-<img
-  src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=abu-sinan&layout=compact&theme=tokyonight&hide_border=true"
-  height="170"
-  alt="Top Languages"
-/>
+## Let's Build Something
 
-<br/><br/>
-
-<img
-  src="https://streak-stats.demolab.com?user=abu-sinan&theme=tokyonight&hide_border=true&background=0d1117&ring=00d9ff&fire=0a84ff&currStreakLabel=94a3b8&sideLabels=94a3b8&currStreakNum=ffffff&sideNums=ffffff&border_radius=10"
-  height="150"
-  alt="GitHub Streak Stats"
-/>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════ -->
-<!--              SNAKE ANIMATION                -->
-<!-- ═══════════════════════════════════════════ -->
+Have a project, need an automation workflow, or want to discuss an AI integration? Feel free to reach out.
 
 <div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/abu-sinan/abu-sinan/output/github-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/abu-sinan/abu-sinan/output/github-snake.svg"
-    />
-    <img
-      alt="Contribution Snake Animation"
-      src="https://raw.githubusercontent.com/abu-sinan/abu-sinan/output/github-snake-dark.svg"
-      width="98%"
-    />
-  </picture>
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════ -->
-<!--           DEVELOPER PHILOSOPHY              -->
-<!-- ═══════════════════════════════════════════ -->
-
-<div align="center">
-
-### ◈ &nbsp;PHILOSOPHY&nbsp; ◈
-
-<br/>
-
-> *"A system that automates one hour of human work per day is worth building.*<br/>
-> *A system that does it for a thousand people is worth shipping."*
-
-<br/>
-
-</div>
-
-| Principle | Application |
-|:----------|:------------|
-| **Ship over perfect** | MVP in production beats a perfect design in Figma |
-| **Automate the boring** | If you do it twice, write a script for it |
-| **Architecture first** | Folder structure is a product decision |
-| **Clean over clever** | Code is read by humans, not just machines |
-| **Prove, don't claim** | Live demos beat bullet points every time |
-
-<br/>
-
-<!-- ═══════════════════════════════════════════ -->
-<!--              CURRENT GOALS                  -->
-<!-- ═══════════════════════════════════════════ -->
-
-<div align="center">
-
-### ◈ &nbsp;2026 ROADMAP&nbsp; ◈
-
-</div>
-
-<br/>
-
-```
-───────────────────────────────────────────────────────
-
-  [✓] Ship personal portfolio with multi-language support
-  [✓] Build production Python bots with real users
-  [→] Build and launch first SaaS with paying users
-  [→] Master async Python architecture + Redis queues
-  [→] Deploy a RAG pipeline into a real product
-  [→] Build an AI agent with multi-step tool use
-  [ ] Reach $1,000 MRR from a shipped SaaS product
-  [ ] Contribute meaningfully to one open-source project
-  [ ] Build a public AI automation template library
-
-───────────────────────────────────────────────────────
-```
-
-<br/>
-
-<!-- ═══════════════════════════════════════════ -->
-<!--               CONNECT SECTION               -->
-<!-- ═══════════════════════════════════════════ -->
-
-<div align="center">
-
-### ◈ &nbsp;LET'S BUILD SOMETHING&nbsp; ◈
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/◈_abusinan.me-0a84ff?style=for-the-badge&logoColor=white)](https://www.abusinan.me)
-[![Upwork](https://img.shields.io/badge/Hire_on_Upwork-6fda44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01e30dce1e0e342629)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abusinan)
-[![X](https://img.shields.io/badge/X_%40AbuSinan__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AbuSinan_)
-[![Email](https://img.shields.io/badge/Gmail-abusinan1523-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abusinan1523@gmail.com)
-
-<br/><br/>
-
-*Open to freelance projects · automation consulting · AI integrations*
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════ -->
-<!--                   FOOTER                    -->
-<!-- ═══════════════════════════════════════════ -->
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:0a84ff,100:0d1117&height=120&section=footer"
-  width="100%"
-  alt="Footer"
-/>
-
-<div align="center">
-
-<sub>
-  Built with precision · Shipped with purpose · Automated where possible
-  <br/>
-  <a href="https://github.com/abu-sinan">github.com/abu-sinan</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:abusinan1523@gmail.com">abusinan1523@gmail.com</a>
-</sub>
-
+  <a href="https://www.abusinan.me"><img src="https://img.shields.io/badge/Website-abusinan.me-0a84ff?style=for-the-badge" alt="Website"/></a>
+  <a href="https://www.upwork.com/freelancers/~01e30dce1e0e342629"><img src="https://img.shields.io/badge/Upwork-Hire%20me-6fda44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/></a>
+  <a href="https://linkedin.com/in/abusinan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://x.com/AbuSinan_"><img src="https://img.shields.io/badge/X-@AbuSinan__-111111?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="mailto:abusinan1523@gmail.com"><img src="https://img.shields.io/badge/Email-abusinan1523%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:123b65,100:0d1117&height=110&section=footer" width="100%" alt="Footer"/>
+  <sub>Built with curiosity · Shipped with purpose · Improved continuously</sub>
 </div>
