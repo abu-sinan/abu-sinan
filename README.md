@@ -7,7 +7,7 @@
 <div align="center">
 
 <a href="https://www.abusinan.me">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1020,45:123B65,100:00D9FF&text=ABU%20SINAN&fontColor=FFFFFF&fontSize=64&fontAlignY=38&desc=DEVELOPER%20%7C%20PRODUCT%20BUILDER%20%7C%20AI%20%26%20AUTOMATION&descSize=14&descAlignY=60&animation=fadeIn&stroke=00D9FF&strokeWidth=1" width="100%" alt="Abu Sinan — Developer, Product Builder, AI and Automation"/>
+  <img src="https://raw.githubusercontent.com/abu-sinan/abu-sinan/main/assets/profile-header.svg" width="100%" alt="Abu Sinan — Developer, Product Builder, AI and Automation"/>
 </a>
 
 <a href="https://readme-typing-svg.demolab.com">
@@ -253,8 +253,6 @@ Have a product idea, need an automation workflow, or want to collaborate on an A
 <a href="mailto:abusinan1523@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:123B65,100:0B1020&height=130&section=footer&animation=fadeIn" width="100%" alt="Animated footer"/>
 
 **Build with curiosity. Ship with purpose. Keep improving.**
 
