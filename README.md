@@ -25,7 +25,7 @@
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/◈_Portfolio-abusinan.me-0a84ff?style=for-the-badge&logoColor=white)](https://abusinan.me)
+[![Portfolio](https://img.shields.io/badge/◈_Portfolio-abusinan.me-0a84ff?style=for-the-badge&logoColor=white)](https://www.abusinan.me)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-6fda44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01e30dce1e0e342629)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abusinan)
 [![X](https://img.shields.io/badge/X_%2F_Twitter-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AbuSinan_)
@@ -149,9 +149,30 @@ const AbuSinan = {
 - Log rotation & isolated sessions
 
 [![View Repo](https://img.shields.io/badge/◈_View_Repo-0a84ff?style=flat-square&logoColor=white)](https://github.com/abu-sinan/popmart_bot)
-![Stars](https://img.shields.io/github/stars/abu-sinan/popmart_bot?style=flat-square&color=ffd700&label=⭐)
+![Stars](https://img.shields.io/github/stars/abu-sinan/popmart_bot?style=flat-square&color=ffd700&label=Stars)
 
 </td>
+<td width="50%" valign="top">
+
+### 📞 &nbsp;Twilio Auto Call Bot
+> Python automation bot that schedules and places monthly outbound voice calls using Twilio's Voice API.
+
+**Problem:** Recurring monthly check-ins, orders, and reminders are easy to miss when handled manually.
+
+**Stack:** `Python` `Twilio Voice API` `schedule`
+
+**Key Features:**
+- Scheduled execution (last day of the month at 9:02 AM)
+- Retry logic (up to 3 attempts on busy/failed calls)
+- Text-to-Speech voice message via Twilio
+- Detailed attempt logging to `call_log.txt`
+
+[![View Repo](https://img.shields.io/badge/◈_View_Repo-0a84ff?style=flat-square&logoColor=white)](https://github.com/abu-sinan/twilio-auto-call-bot)
+![Stars](https://img.shields.io/github/stars/abu-sinan/twilio-auto-call-bot?style=flat-square&color=ffd700&label=Stars)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🔐 &nbsp;SSH Intrusion Monitor
@@ -167,12 +188,9 @@ const AbuSinan = {
 - IP geolocation on suspicious requests
 - Runs silently as a background daemon
 
-[![View Repo](https://img.shields.io/badge/◈_View_Repo-0a84ff?style=flat-square&logoColor=white)](https://github.com/abu-sinan/ssh-log-monitor-telegram)
-![Stars](https://img.shields.io/github/stars/abu-sinan/ssh-log-monitor-telegram?style=flat-square&color=ffd700&label=⭐)
+![Private Repo](https://img.shields.io/badge/Private_Repo-334155?style=flat-square&logo=github&logoColor=white)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎤 &nbsp;AI Persona Interview Engine
@@ -188,11 +206,12 @@ const AbuSinan = {
 - Exports directly to Google Sheets
 - Configurable persona count and prompts
 
-[![View Repo](https://img.shields.io/badge/◈_View_Repo-0a84ff?style=flat-square&logoColor=white)](https://github.com/abu-sinan/persona-interview-bot)
-![Stars](https://img.shields.io/github/stars/abu-sinan/persona-interview-bot?style=flat-square&color=ffd700&label=⭐)
+![Private Repo](https://img.shields.io/badge/Private_Repo-334155?style=flat-square&logo=github&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 📊 &nbsp;Crypto Signal Tracker Bot
 > Tracks trading signals, logs to Sheets, and fires TP/SL alerts via Telegram — fully automated.
@@ -202,13 +221,9 @@ const AbuSinan = {
 **Stack:** `Python` `Telegram Bot API` `Google Sheets API`
 
 **Key Features:**
-- Real-time signal ingestion and logging
-- Automatic Take Profit / Stop Loss alerts
-- Google Sheets history integration
-- Runs continuously as a background service
+- Real-time signal ingestion and logging · Automatic Take Profit / Stop Loss alerts · Google Sheets history integration · Runs continuously as a background service
 
-[![View Repo](https://img.shields.io/badge/◈_View_Repo-0a84ff?style=flat-square&logoColor=white)](https://github.com/abu-sinan/crypto-signal-tracker-bot)
-![Stars](https://img.shields.io/github/stars/abu-sinan/crypto-signal-tracker-bot?style=flat-square&color=ffd700&label=⭐)
+![Private Repo](https://img.shields.io/badge/Private_Repo-334155?style=flat-square&logo=github&logoColor=white)
 
 </td>
 </tr>
@@ -254,10 +269,6 @@ const AbuSinan = {
 
 <!-- ═══════════════════════════════════════════ -->
 <!--             GITHUB ANALYTICS                -->
-<!--                                             -->
-<!-- FIX APPLIED: Removed count_private=true     -->
-<!-- The public vercel instance rate-limits that -->
-<!-- param and returns a broken SVG response.    -->
 <!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
@@ -286,68 +297,12 @@ const AbuSinan = {
   alt="GitHub Streak Stats"
 />
 
-<br/><br/>
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=abu-sinan&bg_color=0d1117&color=00d9ff&line=0a84ff&point=ffffff&area=true&hide_border=true&radius=10"
-  width="98%"
-  alt="Contribution Activity Graph"
-/>
-
-<br/><br/>
-
-<img
-  src="https://github-profile-trophy.vercel.app/?username=abu-sinan&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=4"
-  width="98%"
-  alt="GitHub Profile Trophies"
-/>
-
 </div>
 
 <br/>
 
 <!-- ═══════════════════════════════════════════ -->
-<!--     SNAKE ANIMATION — HIDDEN UNTIL READY   -->
-<!--                                             -->
-<!-- The snake image only works AFTER you run   -->
-<!-- the GitHub Action that generates the SVG.  -->
-<!--                                             -->
-<!-- HOW TO ACTIVATE (5 minutes):               -->
-<!--                                             -->
-<!-- 1. Create this file in this repo:           -->
-<!--    .github/workflows/snake.yml              -->
-<!--                                             -->
-<!-- 2. Paste this content:                      -->
-<!--                                             -->
-<!-- name: Generate Snake Animation              -->
-<!-- on:                                         -->
-<!--   schedule:                                 -->
-<!--     - cron: "0 0 * * *"                     -->
-<!--   workflow_dispatch:                        -->
-<!-- permissions:                                -->
-<!--   contents: write                           -->
-<!-- jobs:                                       -->
-<!--   generate:                                 -->
-<!--     runs-on: ubuntu-latest                  -->
-<!--     steps:                                  -->
-<!--       - name: Generate snake SVG            -->
-<!--         uses: Platane/snk@v3               -->
-<!--         with:                               -->
-<!--           github_user_name: abu-sinan       -->
-<!--           outputs: |                        -->
-<!--             dist/github-snake.svg           -->
-<!--             dist/github-snake-dark.svg?palette=github-dark -->
-<!--       - name: Push to output branch         -->
-<!--         uses: crazy-max/ghaction-github-pages@v3 -->
-<!--         with:                               -->
-<!--           target_branch: output             -->
-<!--           build_dir: dist                   -->
-<!--         env:                                -->
-<!--           GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}} -->
-<!--                                             -->
-<!-- 3. Push, then go to Actions tab             -->
-<!-- 4. Run "Generate Snake Animation" manually  -->
-<!-- 5. Then uncomment the <picture> block below -->
+<!--              SNAKE ANIMATION                -->
 <!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
@@ -380,7 +335,7 @@ const AbuSinan = {
 
 <br/>
 
-> *"A system that automates one hour of human work per day is worth building.*
+> *"A system that automates one hour of human work per day is worth building.*<br/>
 > *A system that does it for a thousand people is worth shipping."*
 
 <br/>
@@ -437,7 +392,7 @@ const AbuSinan = {
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/◈_abusinan.me-0a84ff?style=for-the-badge&logoColor=white)](https://abusinan.me)
+[![Portfolio](https://img.shields.io/badge/◈_abusinan.me-0a84ff?style=for-the-badge&logoColor=white)](https://www.abusinan.me)
 [![Upwork](https://img.shields.io/badge/Hire_on_Upwork-6fda44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01e30dce1e0e342629)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abusinan)
 [![X](https://img.shields.io/badge/X_%40AbuSinan__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AbuSinan_)
